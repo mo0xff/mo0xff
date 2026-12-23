@@ -17,6 +17,7 @@ I've built drone software from ground station to firmware, and led a team of sen
 
 ### C++ · firmware ([ArduPilot](https://github.com/ArduPilot/ardupilot))
 
+- [#35795](https://github.com/ArduPilot/ardupilot/pull/35795): The NMEA output sent the wrong direction of travel to connected devices: flying east was reported as north. Fixed the firmware, and the emulator test that expected the wrong value.
 - [#35640](https://github.com/ArduPilot/ardupilot/pull/35640): Spektrum telemetry reported ESC temperature 100 times too high, and the value overflowed above 65.5 °C. Fixed the scaling.
 
 [All my merged ArduPilot PRs](https://github.com/search?q=org%3AArduPilot+author%3Amo0xff+is%3Apr+is%3Amerged&type=pullrequests)
